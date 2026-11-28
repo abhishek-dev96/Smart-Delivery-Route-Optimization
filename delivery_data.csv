@@ -1,0 +1,14 @@
+source,destination,distance
+A,B,4
+A,C,8
+B,C,3
+B,D,5
+C,D,4
+C,E,7
+D,E,2
+D,F,6
+E,F,3
+E,G,5
+F,G,4
+F,H,7
+G,H,2
